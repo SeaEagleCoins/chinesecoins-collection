@@ -14,7 +14,7 @@ Sea Eagle Coins, Singapore">
 currency,currencies, money, cash, value, sung, song, Northern Song Dynasty, N Song, N. Song, 
 Southern Song Dynasty, S Song, S. Song">
 
-<TITLE>Ancient Chinese coins catalog - Han Dynasty coins catalog</TITLE>
+<TITLE>Ancient Chinese coins catalog - Northern Song Dynasty coins catalog</TITLE>
 
   <style type="text/css">
 
@@ -102,50 +102,61 @@ Southern Song Dynasty, S Song, S. Song">
         padding:10px 5px;
         }
       
-        .container
+      .container
         {
-            display:flex;
-            gap:10px;
-            flex-wrap: wrap;
-            justify-content: center;
-            
-            width:100%;
-            margin:10px auto;
-        }
+        display:flex;
+        gap:10px;
+        flex-wrap: wrap;
+        justify-content: center;
         
-        .box
+        border-radius: 2px;
+        box-shadow: 2px 2px 2px lightgray;
+        
+        max-width: 2400px;
+        min-width: 300px;
+        margin: 0 auto;
+        margin-bottom: 10px;
+        margin-top: 10px;
+        }
+      
+      .box
+       {                                                                                                                                                                                                                                                   
+        background-color: white;
+        border-radius: 12px;
+        padding: 8px;
+        box-shadow: 0 2px 8px lightgrey;
+        flex:0;
+        min-width: 300px;
+        transition: transform 0.2s;
+        margin-bottom: 10px;
+       }
+       
+       .box:hover
+       {
+          transform: translate(-4px);
+       }
+      
+      .images
         {
-            background-color: white;
-            border-radius: 12px;
-            padding: 8px;
-            box-shadow: 0 2px 8px lightgrey;
-            width: fit-content;
-            transition: transform 0.2s;
-            margin-bottom: 10px;
+        display:flex;
+        flex-wrap: wrap;
+        gap:8px;
+      
+        justify-content: center;
+        margin-bottom: 5px;
         }
-        
-        .box:hover
-        {
-            transform: translateY(-4px);
-        }
-        
-        .images
-        {
-            display:flex;
-            gap:8px;
-            justify-content:center;
-            margin-bottom:5px;
-        }
-        
-        .images img
-        {
-            width: min(42vw, 190px);
-            height: auto;
-        
-            border-radius: 20px;
-            object-fit: cover;
-            transition: transform 0.2s;
-        }
+      
+      .images img
+       {
+       max-width: 100%;
+       height: auto;
+       width: 130px;
+      
+       border-radius: 20px;
+       border: 2px lightskyblue;
+       object-fit: cover;
+       transition: transform 0.2s;
+       }
       
       .images img:hover
       {
@@ -641,7 +652,7 @@ Southern Song Dynasty, S Song, S. Song">
 
 <P>
 <FONT size=2>
-Eigtheen Emperors ruled during the Song Dynasty, which was divided into 2 periods; 
+Eigtheen (18) emperors ruled during the Song Dynasty, which was divided into 2 periods; 
 the Northern Song Dynasty (A.D. 960 - 1127) and the Southern Song Dynasty (A.D. 1127 - 1279). 
 The Song coins casted during this period were subtle and complex with numerous varieties and 
 vast number of calligraphic styles.
@@ -666,34 +677,3 @@ of the North with one key difference; Southern Song coins bore the year of the m
 </body>
 
 </html>
-
-@media (max-width:768px)
-{
-    body
-    {
-        padding:4px;
-    }
-
-    .container
-    {
-        padding:4px;
-        gap:6px;
-    }
-
-    .box
-    {
-        margin:0;
-    }
-}
-
-
-
-<P>
-<P>
-<P>
-<H3>Ancient Chinese coins:  A brief history of Song Dynasty coins </H3>
-<P>
-
-
-</BODY>
-</HTML>
